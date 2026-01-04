@@ -6,7 +6,7 @@ int display(int iValue)
 	
 	sum = (iValue *(iValue+1))/2;
 	//printf("%d",sum);
-	return sum;
+	return sum; //return summession
 }
 int main()
 {
